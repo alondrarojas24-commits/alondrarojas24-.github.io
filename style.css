@@ -1,0 +1,33 @@
+body{
+	background-color: #53cf45;
+}
+h1{
+	background-color: #ffffe9;
+	font-family: Baby Monkey;
+	text-align: center;
+}
+div.centrar{
+text-align: center;
+}
+div.centrar table {
+margin: 0 auto;
+text-align: left;
+}
+table{
+	background-color: #dae961;
+	border: 2px black solid;
+	border-spacing: 5px 5px;
+	width: 50%;
+}
+th{
+	border: 2px black dashed;
+}
+td{
+	border: 2px black solid;
+	color: black;
+	text-align: center;
+	font-family: Dominique;
+}
+tr:hover{
+	background-color: #ffffa6;
+}
